@@ -9,8 +9,9 @@
 ## 🛠️ Personal Projects
 
 - 🔹 [My Portfolio](https://ara-ta3.github.io/) - This site serves as both my portfolio and a playground for trying out new technologies.
-- 🔹 [Nekometry](https://nekometry.web.app/?utm_source=github&utm_medium=referral) – A cat nutrition calculator for Japanese users, designed with TypeScript and React.
-- 🔹 [KurashiLab](https://kurashilab.pages.dev/?utm_source=github&utm_medium=referral) - A collection of practical calculators for everyday life in Japan, including electricity costs and financial planning.
+- 🔹 [Nekometry](https://nekometry.com/?utm_source=github&utm_medium=referral) – A cat nutrition calculator for Japanese users, designed with TypeScript and React.
+- 🔹 [KurashiLab](https://kurashilab.app/?utm_source=github&utm_medium=referral) - A collection of practical calculators for everyday life in Japan, including electricity costs and financial planning.
+- 🔹 [Matharium](https://matharium.com/?utm_source=github&utm_medium=referral) - An interactive platform for exploring mathematics through visualizations and Japanese entrance exam problems.
 
 ## 📜 Templates
 
